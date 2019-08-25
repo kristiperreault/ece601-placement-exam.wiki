@@ -11,4 +11,4 @@ Jill is an undergraduate student majoring in Anthropology and Sociology. As part
 # User Profile 3
 As an online teacher, I want the ability to meet with the students in my diverse class across the globe at any time so that I can provide anyone anywhere with a quality education, regardless of background and language. 
 
-Bethany is an online educator, specializing in ages 10-16. As part of her teaching philosophy, Bethany wants to be able to provide anyone with quality education. Although she can speak multiple different languages, her students come from all over, and usually only speak one language. Bethany prefers to engage with her students face-to-face, and can find difficulty doing this with the language barrier. 
+Ryan is an online educator, specializing in ages 10-16. As part of his teaching philosophy, Ryan wants to be able to provide anyone with quality education. Although he can speak multiple different languages, his students come from all over, and usually only speak one language. Ryan prefers to engage with her students face-to-face, and can find difficulty doing this with the language barrier. 
