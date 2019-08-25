@@ -1,4 +1,4 @@
-# Skype Real-Time language translator w/ Microsoft Translator
+# Skype Real-Time Language Translator with Microsoft Translator
 * SaaS offering for real-time language translation as part of Skype
 * Conversion for 10 languages
 * Text translator for over 60 languages
