@@ -6,6 +6,6 @@ Pages include:
 * Product Statement
 * Challenges
 * Minimal Viable Product
-* Future Releases & Features
+* Future Features & Releases
 
 _Note: These pages are for note-taking and processing purposes. For final drafts, please see the report included in this repository._
