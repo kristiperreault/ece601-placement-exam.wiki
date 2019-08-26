@@ -5,5 +5,7 @@ Pages include:
 * User Personas and Statements
 * Product Statement
 * Challenges
+* Minimal Viable Product
+* Future Releases & Features
 
 _Note: These pages are for note-taking and processing purposes. For final drafts, please see the report included in this repository._
