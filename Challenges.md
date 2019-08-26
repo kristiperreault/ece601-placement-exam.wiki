@@ -1,4 +1,4 @@
-What challenges does this SaaS present? What was difficult to work through?
+What challenges does this SaaS present? What will be difficult to work through?
 
 * **Storage:** Most language translation occurs text-to-text, meaning that audio files will have to be saved somewhere, converted to text files that will also have to be stored, and translated to another text file. With multiple calls occurring, these files can quickly grow to be large and numerous, and we need a place to store and manage (retention, location, etc) all of them.
 * **Price:** All cloud services will cost money, some more than others. Even in a "pay for what you use" model, we have a large number of files to store, and many processes utilizing several different services, which can quickly add up. How do we optimize cost for us and the user?
